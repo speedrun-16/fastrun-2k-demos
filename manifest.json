@@ -1,7 +1,7 @@
 {
   "category": 11,
   "categoryName": "2K Run",
-  "updatedAt": "2026-12-27T00:00:00.860Z",
+  "updatedAt": "2026-12-27T18:00:00.315Z",
   "maps": {
     "speedrun_voidrun": {
       "n": 1,
@@ -212,6 +212,12 @@
       "best": 15474,
       "at": "2026-11-16T17:11:27.000Z",
       "manifest": "maps/speedrun_df_kool_mini7/manifest.json"
+    },
+    "deathrun_fusion_ancient": {
+      "n": 1,
+      "best": 4440,
+      "at": "2026-12-27T12:23:15.000Z",
+      "manifest": "maps/deathrun_fusion_ancient/manifest.json"
     },
     "speedrun_arc_maxfps": {
       "n": 1,
