@@ -1,0 +1,35 @@
+{
+  "map": "deathrun_projetocs2",
+  "updatedAt": "2026-12-27T00:00:00.860Z",
+  "runs": [
+    {
+      "uid": "ZTVJ1AJS2",
+      "rid": 102051,
+      "hash": "77c6acde3990114c2928f496a41fc01e67fad0a8cfe6b0462f7d9b0ae873a178",
+      "t": 7875,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-26T20:19:31.000Z",
+      "zip": "00007875_STEAM_0_1_87291981_20261226-201931.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_projetocs2-20261226-#ZTVJ1AJS2.dem",
+          "off": 73,
+          "size": 82095
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_projetocs2-20261226-#ZTVJ1AJS2.analysis.json",
+          "off": 82251,
+          "size": 15281
+        },
+        {
+          "type": "replay",
+          "name": "102051.replay.xz",
+          "off": 97578,
+          "size": 22748
+        }
+      ]
+    }
+  ]
+}

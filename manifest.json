@@ -1,7 +1,7 @@
 {
   "category": 11,
   "categoryName": "2K Run",
-  "updatedAt": "2026-11-23T00:00:09.729Z",
+  "updatedAt": "2026-12-27T00:00:00.860Z",
   "maps": {
     "speedrun_voidrun": {
       "n": 1,
@@ -75,6 +75,12 @@
       "at": "2025-11-21T14:07:48Z",
       "manifest": "maps/speedrun_grasz_final/manifest.json"
     },
+    "deathrun_3dust_1": {
+      "n": 1,
+      "best": 5921,
+      "at": "2026-12-26T21:01:09.000Z",
+      "manifest": "maps/deathrun_3dust_1/manifest.json"
+    },
     "speedrun_record": {
       "n": 1,
       "best": 4872,
@@ -92,6 +98,12 @@
       "best": 3426,
       "at": "2026-09-20T18:12:48.000Z",
       "manifest": "maps/speedrun_1000fps_battle/manifest.json"
+    },
+    "deathrun_projetocs2": {
+      "n": 1,
+      "best": 7875,
+      "at": "2026-12-26T20:19:31.000Z",
+      "manifest": "maps/deathrun_projetocs2/manifest.json"
     },
     "speedrun_evidenz2": {
       "n": 1,
