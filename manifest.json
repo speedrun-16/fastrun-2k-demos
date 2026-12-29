@@ -1,7 +1,7 @@
 {
   "category": 11,
   "categoryName": "2K Run",
-  "updatedAt": "2026-12-27T18:00:00.315Z",
+  "updatedAt": "2026-12-29T00:00:00.106Z",
   "maps": {
     "speedrun_voidrun": {
       "n": 1,
@@ -146,6 +146,12 @@
       "best": 4676,
       "at": "2026-06-05T18:44:53Z",
       "manifest": "maps/speedrun_toni/manifest.json"
+    },
+    "speedrun_solivore": {
+      "n": 1,
+      "best": 27015,
+      "at": "2026-12-28T21:48:05.000Z",
+      "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_emevaelx3": {
       "n": 1,
