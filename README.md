@@ -6,9 +6,9 @@ Personal best demo archive for the 2K Run category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 43 |
-| Archived PBs | 54 |
-| Latest Update | 2026-12-28 |
+| Maps | 44 |
+| Archived PBs | 55 |
+| Latest Update | 2026-12-30 |
 
 ## Structure
 
