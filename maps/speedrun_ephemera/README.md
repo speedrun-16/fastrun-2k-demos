@@ -6,7 +6,7 @@ Personal best demo archive for this map in the 2K Run category.
 
 | Metric | Value |
 | :-- | --: |
-| Archived PBs | 1 |
+| Archived PBs | 2 |
 | Latest Update | 2026-12-30 |
 
 ## Structure

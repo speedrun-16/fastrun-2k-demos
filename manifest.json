@@ -1,7 +1,7 @@
 {
   "category": 11,
   "categoryName": "2K Run",
-  "updatedAt": "2026-12-30T18:00:00.274Z",
+  "updatedAt": "2026-12-31T00:00:00.263Z",
   "maps": {
     "speedrun_voidrun": {
       "n": 1,
@@ -28,9 +28,9 @@
       "manifest": "maps/speedrun_w00dfun/manifest.json"
     },
     "speedrun_ephemera": {
-      "n": 1,
+      "n": 2,
       "best": 11615,
-      "at": "2026-12-30T16:40:09.000Z",
+      "at": "2026-12-30T23:35:07.000Z",
       "manifest": "maps/speedrun_ephemera/manifest.json"
     },
     "deathrun_chemical": {
