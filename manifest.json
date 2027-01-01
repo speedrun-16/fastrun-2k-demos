@@ -1,7 +1,7 @@
 {
   "category": 11,
   "categoryName": "2K Run",
-  "updatedAt": "2026-12-31T00:00:00.263Z",
+  "updatedAt": "2027-01-01T18:00:00.207Z",
   "maps": {
     "speedrun_voidrun": {
       "n": 1,
@@ -128,6 +128,12 @@
       "best": 6604,
       "at": "2026-06-04T16:40:36Z",
       "manifest": "maps/speedrun_tr/manifest.json"
+    },
+    "speedrun_r3x": {
+      "n": 1,
+      "best": 8427,
+      "at": "2027-01-01T14:58:51.000Z",
+      "manifest": "maps/speedrun_r3x/manifest.json"
     },
     "deathrun_astro": {
       "n": 2,
