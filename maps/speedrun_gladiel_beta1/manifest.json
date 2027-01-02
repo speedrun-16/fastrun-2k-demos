@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_gladiel_beta1",
+  "updatedAt": "2027-01-02T12:00:00.323Z",
+  "runs": [
+    {
+      "uid": "ZCPLZPND0",
+      "rid": 103780,
+      "hash": "94d1655ad100b2013590870ba4e941fd1ad06bfa1f85027c390d72ab07c398d4",
+      "t": 21457,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2027-01-02T11:11:49.000Z",
+      "zip": "00021457_STEAM_0_1_87291981_20270102-111149.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_gladiel_beta1-20270102-#ZCPLZPND0.dem",
+          "off": 76,
+          "size": 183858
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_gladiel_beta1-20270102-#ZCPLZPND0.analysis.json",
+          "off": 184020,
+          "size": 37010
+        },
+        {
+          "type": "replay",
+          "name": "103780.replay.xz",
+          "off": 221076,
+          "size": 60260
+        }
+      ]
+    }
+  ]
+}

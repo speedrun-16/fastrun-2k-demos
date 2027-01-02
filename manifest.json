@@ -1,7 +1,7 @@
 {
   "category": 11,
   "categoryName": "2K Run",
-  "updatedAt": "2027-01-01T18:00:00.207Z",
+  "updatedAt": "2027-01-02T12:00:00.323Z",
   "maps": {
     "speedrun_voidrun": {
       "n": 1,
@@ -230,6 +230,12 @@
       "best": 15474,
       "at": "2026-11-16T17:11:27.000Z",
       "manifest": "maps/speedrun_df_kool_mini7/manifest.json"
+    },
+    "speedrun_gladiel_beta1": {
+      "n": 1,
+      "best": 21457,
+      "at": "2027-01-02T11:11:49.000Z",
+      "manifest": "maps/speedrun_gladiel_beta1/manifest.json"
     },
     "deathrun_fusion_ancient": {
       "n": 1,

@@ -6,9 +6,9 @@ Map-level archive directory for the 2K Run category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 45 |
-| Archived PBs | 57 |
-| Latest Update | 2027-01-01 |
+| Maps | 46 |
+| Archived PBs | 58 |
+| Latest Update | 2027-01-02 |
 
 ## Structure
 
